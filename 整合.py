@@ -1,0 +1,10 @@
+import pandas as pd
+df1 = pd.read_excel('CMA公司航运.xlsx')
+df2 = pd.read_excel('COSCO公司航运.xlsx')
+df3 = pd.read_excel('EMC公司航运.xlsx')
+df4 = pd.read_excel('MCS公司航运.xlsx')
+df5 = pd.read_excel('MSK公司航运.xlsx')
+df6 = pd.read_excel('ONE公司航运.xlsx')
+df7 = pd.read_excel('PLT公司航运.xlsx')
+e = pd.concat([df1, df2, df3, df4, df5, df6, df7], ignore_index=True)
+e.to_excel('xinwen.xlsx', index=False)
